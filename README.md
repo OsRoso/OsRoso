@@ -2,7 +2,7 @@
 
 Computer Science & Data Science student with a background in Industrial Engineering, Finance, Business Analytics, Operations and International Business.
 
-I am currently building my technical portfolio in Data Analytics, Business Intelligence, Python, SQL, Machine Learning and process automation, combining my professional experience in business operations with my current studies in technology and data science.
+Currently building technical skills in Data Analytics, Business Intelligence, Python, SQL and Machine Learning while leveraging professional experience in operations, process improvement and business analytics.
 
 ## About Me
 
