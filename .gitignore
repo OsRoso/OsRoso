@@ -1,0 +1,11 @@
+# Ejecutables y binarios
+*.exe
+*.o
+*.obj
+
+# Archivos de FreeGLUT locales (opcional si solo quieres compartir código)
+lib/
+*.dll
+
+# Carpetas de configuración del editor
+.vscode/
