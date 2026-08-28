@@ -3,7 +3,7 @@
 *.o
 *.obj
 
-# Archivos de FreeGLUT locales (opcional si solo quieres compartir código)
+# Archivos de FreeGLUT locales
 lib/
 *.dll
 
